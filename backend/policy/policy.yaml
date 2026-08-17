@@ -1,0 +1,19 @@
+version: "1.0.0"
+min_confidence: 0.70
+categories:
+  hardware:
+    auto_approve_limit_lkr: 50000
+    auto_approve_risk: ["low"]
+  software:
+    auto_approve_limit_lkr: 25000
+    auto_approve_risk: ["low"]
+  training:
+    auto_approve_limit_lkr: 75000
+    auto_approve_risk: ["low"]
+  facilities:
+    auto_approve_limit_lkr: 15000
+    auto_approve_risk: ["low"]
+  travel:
+    auto_approve_limit_lkr: 0        # travel always sees a human
+    auto_approve_risk: []
+  # `other` is deliberately absent -> unknown category -> review

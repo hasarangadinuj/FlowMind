@@ -1,0 +1,17 @@
+{
+  // Point VS Code at the backend venv so it stops re-detecting one.
+  "python.defaultInterpreterPath": "${workspaceFolder}/backend/.venv/Scripts/python.exe",
+
+  // Set this to false if you want to stop the venv auto-activating
+  // (the Set-ExecutionPolicy + Activate.ps1 lines) in every new terminal.
+  "python.terminal.activateEnvironment": true,
+
+  "python.testing.pytestEnabled": true,
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestArgs": ["backend"],
+
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.pytest_cache": true
+  }
+}
